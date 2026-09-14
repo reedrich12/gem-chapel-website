@@ -2704,7 +2704,9 @@ footer {
   .about-visual { height: 300px; }
   .about-card-1 { width: 200px; height: 260px; }
   .about-card-1 .stat-number { font-size: 3.5rem; }
-  .about-card-2 { width: 180px; height: 240px; }
+  .about-card-2 { width: 180px; height: 240px; padding: 1.25rem; }
+  .about-card-2 .verse-text { font-size: 0.95rem; line-height: 1.4; }
+  .about-card-2 .verse-ref { font-size: 0.75rem; margin-bottom: 0.5rem; }
   .footer-top { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; gap: 0.8rem; text-align: center; }
   .leaders-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
